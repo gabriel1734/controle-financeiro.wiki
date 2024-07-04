@@ -5,14 +5,8 @@ Auxiliar o usuário na gestão eficiente de suas finanças pessoais, proporciona
 
 Registrar todas as entradas e saídas de dinheiro, categorizando-as por tipo de despesa (alimentação, transporte, moradia, etc.).
 Fornecer visão abrangente dos hábitos de consumo do usuário, identificando áreas de economia potencial.
-### Criação de Orçamentos
 
-Definir limites de gastos para cada categoria de despesa, alinhados com a renda disponível do usuário.
-Monitorar o cumprimento do orçamento em tempo real, alertando sobre possíveis ultrapassagens.
-### Planejamento Financeiro
 
-Estabelecer metas financeiras de curto, médio e longo prazo (aquisição de bens, viagens, aposentadoria, etc.).
-Criar planos de ação para alcançar as metas definidas, com base na capacidade de poupança do usuário.
 ### Gestão de Dívidas
 
 Rastreie o saldo devedor de diferentes tipos de dívidas (cartões de crédito, empréstimos, etc.).
