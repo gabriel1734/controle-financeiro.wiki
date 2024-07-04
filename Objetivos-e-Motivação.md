@@ -1,17 +1,44 @@
 # Objetivos Principais
-> Nesta seção, destacamos os principais objetivos que orientam o desenvolvimento e uso da nosso sistema financeiro 
+Auxiliar o usuário na gestão eficiente de suas finanças pessoais, proporcionando controle sobre seus gastos, receitas e patrimônio.
+## Objetivos Específicos
+H3: Rastreabilidade de Gastos
 
-- **Eficiência no Gerenciamento de Tempo**: Proporcionar aos usuários uma ferramenta que otimize o gerenciamento do tempo, facilitando o acesso e gerenciamento de seu dinheiro.
+Registrar todas as entradas e saídas de dinheiro, categorizando-as por tipo de despesa (alimentação, transporte, moradia, etc.).
+Fornecer visão abrangente dos hábitos de consumo do usuário, identificando áreas de economia potencial.
+### Criação de Orçamentos
 
-- **Facilidade de Uso**: Criar uma interface intuitiva e amigável que permita aos usuários utilizar o sistema financeiro sem dificuldades, independentemente do nível de experiência com tecnologia.
+Definir limites de gastos para cada categoria de despesa, alinhados com a renda disponível do usuário.
+Monitorar o cumprimento do orçamento em tempo real, alertando sobre possíveis ultrapassagens.
+### Planejamento Financeiro
 
-- **Aumento do Controle de gastos**: Contribuir para o aumento da produtividade pessoal e profissional dos usuários, auxiliando na organização e controlando gastos.
+Estabelecer metas financeiras de curto, médio e longo prazo (aquisição de bens, viagens, aposentadoria, etc.).
+Criar planos de ação para alcançar as metas definidas, com base na capacidade de poupança do usuário.
+### Gestão de Dívidas
 
-# Motivações por Trás do Desenvolvimento
-> Aqui, discutimos as motivações que inspiraram o desenvolvimento do nosso sistema de controle de gastos:
+Rastreie o saldo devedor de diferentes tipos de dívidas (cartões de crédito, empréstimos, etc.).
+Calcular juros e prazos de pagamento, otimizando a estratégia de quitação das dívidas.
+### Acompanhamento de Investimentos
 
-- **Solução para Desafios Cotidianos**: Reconhecemos os desafios enfrentados diariamente na gestão do tempo e acreditamos que um sistema que ajude ao usuário a controlar eficaz pode ser uma solução valiosa para enfrentá-los.
+Monitorar o desempenho de investimentos em diferentes ativos (ações, fundos, etc.).
+Visualizar gráficos e relatórios que auxiliem na tomada de decisões de investimento mais conscientes.
+### Relatórios e Análises
 
-- **Aprimoramento da Experiência do Usuário**: Buscamos constantemente melhorar a experiência do usuário, tornando-a mais agradável e produtiva, o que nos motiva a aprimorar continuamente nossa agenda eletrônica.
+Gerar relatórios personalizados sobre gastos, receitas, patrimônio e investimentos.
+Fornecer análises de tendências e padrões de consumo, auxiliando na identificação de oportunidades de economia e otimização financeira.
+# Motivação
+A utilização de um sistema de controle de gastos financeiros oferece diversos benefícios aos usuários, como:
 
-- **Inovação Tecnológica**: Estamos comprometidos com a inovação e o uso criativo da tecnologia para resolver problemas do mundo real. A agenda eletrônica é um exemplo de como a tecnologia pode simplificar tarefas cotidianas.
+Maior Controle Financeiro: Permite ter uma visão clara da situação financeira, facilitando o controle de gastos e evitando o endividamento.
+Melhor Tomada de Decisões: Fornece informações essenciais para tomar decisões financeiras mais conscientes e alinhadas com os objetivos pessoais.
+Alcançar Metas Financeiras: Auxilia na definição e acompanhamento de metas financeiras, aumentando as chances de sucesso.
+Redução do Estresse Financeiro: Proporciona tranquilidade e segurança ao saber que as finanças estão sob controle.
+Maior Qualidade de Vida: Permite investir em sonhos e objetivos, proporcionando uma vida mais satisfatória.
+# Público-alvo
+O sistema de controle de gastos financeiros é direcionado a qualquer pessoa que deseja ter mais controle sobre suas finanças, desde estudantes e jovens adultos até famílias e indivíduos aposentados.
+
+# Funcionalidades Essenciais
+Registro de receitas e despesas com categorização por tipo de gasto.
+Criação e acompanhamento de orçamentos.
+Definição de metas financeiras.
+Gestão de dívidas.
+Geração de relatórios.
