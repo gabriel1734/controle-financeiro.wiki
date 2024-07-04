@@ -10,14 +10,11 @@ Fornecer visão abrangente dos hábitos de consumo do usuário, identificando á
 ### Gestão de Dívidas
 
 Rastreie o saldo devedor de diferentes tipos de dívidas (cartões de crédito, empréstimos, etc.).
-Calcular juros e prazos de pagamento, otimizando a estratégia de quitação das dívidas.
-### Acompanhamento de Investimentos
 
-Monitorar o desempenho de investimentos em diferentes ativos (ações, fundos, etc.).
-Visualizar gráficos e relatórios que auxiliem na tomada de decisões de investimento mais conscientes.
 ### Relatórios e Análises
 
 Gerar relatórios personalizados sobre gastos, receitas, patrimônio e investimentos.
+Gerar relatórios personalizados com gráficos de consumo financeiro   
 Fornecer análises de tendências e padrões de consumo, auxiliando na identificação de oportunidades de economia e otimização financeira.
 # Motivação
 A utilização de um sistema de controle de gastos financeiros oferece diversos benefícios aos usuários, como:
