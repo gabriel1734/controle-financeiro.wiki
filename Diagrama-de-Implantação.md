@@ -4,7 +4,7 @@ Um diagrama de implantação, também conhecido como diagrama de instalação UM
 
 ```mermaid
 graph TD;
-A[Máquina do Usuário] -- "Armazenamento" --> B[arquivo texto local];
+A[Máquina do Usuário] -- "Armazenamento" --> B[Banco de Dados local];
 A -- "Interface" --> C[Aplicativo Desktop Nativo];
 C -- "Acesso" --> B;
 ```
