@@ -1,5 +1,5 @@
 # Objetivos Principais
-Auxiliar o usuário na gestão eficiente de suas finanças pessoais, proporcionando controle sobre seus gastos, receitas e patrimônio.
+Auxiliar o usuário na gestão eficiente de suas finanças pessoais, proporcionando controle sobre seus gastos.
 ## Objetivos Específicos
 ### Rastreabilidade de Gastos
 
