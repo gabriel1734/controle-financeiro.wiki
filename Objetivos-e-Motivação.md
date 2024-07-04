@@ -1,7 +1,7 @@
 # Objetivos Principais
 Auxiliar o usuário na gestão eficiente de suas finanças pessoais, proporcionando controle sobre seus gastos, receitas e patrimônio.
 ## Objetivos Específicos
-H3: Rastreabilidade de Gastos
+### Rastreabilidade de Gastos
 
 Registrar todas as entradas e saídas de dinheiro, categorizando-as por tipo de despesa (alimentação, transporte, moradia, etc.).
 Fornecer visão abrangente dos hábitos de consumo do usuário, identificando áreas de economia potencial.
