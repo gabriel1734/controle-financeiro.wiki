@@ -8,7 +8,7 @@
 
 ### Descrição:
 
-- Esse requisito descreve a criação de um novo contato na agenda eletrônica.
+- Esse requisito descreve o uso de entrada do usuário ao sistema.
 
 ### Entradas:
 
