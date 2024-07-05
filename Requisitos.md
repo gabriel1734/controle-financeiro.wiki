@@ -4,7 +4,7 @@
 ## RF01 Autenticação do usuário 
 
 ### Função:
-
+Cria um acesso ao usuário e nas demais entradas apenas solicita senha de acesso 
 
 ### Descrição:
 
@@ -12,7 +12,7 @@
 
 ### Entradas:
 
-
+- Valores em STRING como nomes e senhas com caracteres especiais 
 
 ### Origem:
 
@@ -35,13 +35,13 @@
 
 - Nenhum
 
-## RF02 Armazenar entradas e saidas
+## RF02 Armazenar entradas e saídas
 
 ### Função
-
+Armazena as entradas e saídas já categorizadas no banco de dados local
 
 ### Descrição:
-
+Ao usuário definir seu saldo e suas entradas e saídas financeiras o sistema irá armazena-las
 
 
 ### Entradas: 
