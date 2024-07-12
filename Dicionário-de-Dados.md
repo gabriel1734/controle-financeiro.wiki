@@ -28,6 +28,7 @@ Cada índice da lista possui os seguintes campos separados por linha:
 | Id | INTEGER | PRIMARY KEY AUTOINCREMENT | Identificador único da transação. Deve conter obrigatoriamente 1 caractere numérico. |
 | UsuarioId | INTEGER | Chave estrangeira referenciando `Usuarios.Id` | Representa o identificador do usuário associado à transação. Deve conter obrigatoriamente 1 caractere numérico. |
 | CategoriaId | INTEGER | Chave estrangeira referenciando `Categorias.Id` | Representa o identificador da categoria associada à transação. Deve conter obrigatoriamente 1 caractere numérico. |
+| Valor | Decimal | Não nulo | Representa o valor da transação. Deve ser um número decimal. |
 | Data | TEXT | Não nulo | Representa a data da transação. Deve ser uma data válida no formato `YYYY-MM-DD hh:mm:ss`. |
 | Descricao | TEXT | Não nulo | Representa a descrição da transação. Deve conter obrigatoriamente 1 caractere. |
 | Tipo | TEXT | Mínimo 1 caractere, máximo 10 caracteres | Representa o tipo da transação (entrada ou saída). |
@@ -67,6 +68,7 @@ Cada índice da lista possui os seguintes campos separados por linha:
 * **Id**: Representa o identificador único da transação. Deve conter obrigatoriamente 1 caractere numérico.
 * **UsuarioId**: Representa o identificador do usuário associado à transação. Deve conter obrigatoriamente 1 caractere numérico.
 * **CategoriaId**: Representa o identificador da categoria associada à transação. Deve conter obrigatoriamente 1 caractere numérico.
+* **Valor**: Representa o valor da transação. Deve ser um número decimal.
 * **Data**: Representa a data da transação. Deve ser uma data válida no formato `YYYY-MM-DD hh:mm:ss`.
 * **Descricao**: Representa a descrição da transação. Deve conter obrigatoriamente 1 caractere.
 * **Tipo**: Representa o tipo da transação (entrada ou saída). Deve conter entre 1 e 10 caracteres.
