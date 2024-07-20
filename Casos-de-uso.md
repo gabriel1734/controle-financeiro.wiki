@@ -11,10 +11,15 @@
 
 ### Pré-condição:
 - O programa deve estar em execução.
+- O usuário deve ter uma conta registrada no sistema.
+- O usuário deve ter acesso a um dispositivo com conexão à internet.
+- O usuário deve saber suas credenciais de acesso (nome de usuário e senha).
 
 ### Pós-condições:
 
-- usuário é criado e armazenado.
+- usuário é criado e armazenado
+- Se a autenticação for bem-sucedida, o usuário terá acesso às funcionalidades do sistema.
+- Se a autenticação falhar, o usuário receberá uma mensagem de erro e terá a oportunidade de tentar novamente..
 
 
 ## 2. Caso de uso: Entradas e saídas financeiras
@@ -25,34 +30,44 @@
 
 ### Pré-condição:
 - O programa deve estar em execução.
+- O usuário deve estar autenticado no sistema.
+- O usuário deve ter acesso à página de registro de transações.
+- O usuário deve ter as informações da transação em mãos (valor, data, categoria, descrição e tipo).
 
 ### Pós-condições:
 
-- Entradas e saídas ficam salvas no banco de dados .
+- A transação é registrada com sucesso no banco de dados.
+- O sistema exibe uma mensagem de confirmação para o usuário.
+- O saldo do usuário é atualizado automaticamente.
 
 ## 3.  Filtrar busca das entradas e saídas 
-- O sistema deve permitir aos usuários buscar as entradas e saídas por categorias ou datas salvas 
+- Este caso de uso descreve o processo pelo qual o usuário filtra a busca de transações financeiras no sistema, permitindo que ele visualize apenas as transações que atendem a critérios específicos.
 
 ### Atores:
 - Usuário.
 
 ### Pré-condição:
-- O programa deve estar em execução.
+- O usuário deve estar autenticado no sistema.
+- O usuário deve ter acesso à página de listagem de transações.
 
 ### Pós-condições:
 
-- As novas informações serão exibidas.
+- A lista de transações é filtrada de acordo com os critérios selecionados pelo usuário.
+- O sistema exibe a lista de transações filtradas para o usuário.
 
 
 ## 4. Gerar relatório de acordo com a preferencia de busca do usuário  
 
-- O sistema deve permitir aos usuários gerar um relatório mostrando o filtro aplicado pelo usuário 
+- Este caso de uso descreve o processo pelo qual o usuário gera um relatório personalizado das suas transações financeiras, com base em critérios específicos e opções de formatação definidas pelo próprio usuário.
+
 ### Atores:
 - Usuário.
 
 ### Pré-condição:
-- O programa deve estar em execução.
+- O usuário deve estar autenticado no sistema.
+- O usuário deve ter acesso à página de geração de relatórios.
 
 ### Pós-condições:
 
-- O relatório deverá ser gerado e produzido na tela do usuário 
+- O relatório de transações é gerado de acordo com as preferências do usuário.
+- O usuário pode visualizar, baixar ou imprimir o relatório.
