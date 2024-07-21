@@ -12,6 +12,7 @@ Cada índice da lista possui os seguintes campos separados por linha:
 | --- | --- | --- | --- |
 | Id | INTEGER | PRIMARY KEY AUTOINCREMENT | Identificador único da categoria. Deve conter obrigatoriamente 1 caractere numérico. |
 | Nome | TEXT | Mínimo 1 caractere, máximo 100 caracteres | Representa o nome da categoria. |
+| Status | BOOLEAN | Não nulo | Representa o status da categoria (ativo/inativo). |
 
 ### Tabela: `Usuarios`
 
@@ -56,6 +57,7 @@ Cada índice da lista possui os seguintes campos separados por linha:
 
 * **Id**: Representa o identificador único da categoria. Deve conter obrigatoriamente 1 caractere numérico.
 * **Nome**: Representa o nome da categoria. Deve conter entre 1 e 100 caracteres.
+* **Status**: Representa o status da categoria (ativo/inativo).
 
 ### Usuarios
 
