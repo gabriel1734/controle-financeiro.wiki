@@ -34,14 +34,6 @@ Cada índice da lista possui os seguintes campos separados por linha:
 | Descricao | TEXT | Não nulo | Representa a descrição da transação. Deve conter obrigatoriamente 1 caractere. |
 | Tipo | TEXT | Mínimo 1 caractere, máximo 10 caracteres | Representa o tipo da transação (entrada ou saída). |
 
-### Tabela: `Saldos`
-
-| Nome | Tipo | Restrições | Descrição |
-| --- | --- | --- | --- |
-| Id | INTEGER | PRIMARY KEY AUTOINCREMENT | Identificador único do saldo. Deve conter obrigatoriamente 1 caractere numérico. |
-| UsuarioId | INTEGER | Chave estrangeira referenciando `Usuarios.Id` | Representa o identificador do usuário associado ao saldo. Deve conter obrigatoriamente 1 caractere numérico. |
-| TransacaoId | INTEGER | Chave estrangeira referenciando `Transacoes.Id` | Representa o identificador da transação associada ao saldo. Deve conter obrigatoriamente 1 caractere numérico. |
-| ValorSaldo | TEXT | Não nulo | Representa o valor do saldo. Deve conter obrigatoriamente 1 caractere. |
 
 ## Relacionamentos
 
@@ -75,11 +67,5 @@ Cada índice da lista possui os seguintes campos separados por linha:
 * **Descricao**: Representa a descrição da transação. Deve conter obrigatoriamente 1 caractere.
 * **Tipo**: Representa o tipo da transação (entrada ou saída). Deve conter entre 1 e 10 caracteres.
 
-### Saldos
-
-* **Id**: Representa o identificador único do saldo. Deve conter obrigatoriamente 1 caractere numérico.
-* **UsuarioId**: Representa o identificador do usuário associado ao saldo. Deve conter obrigatoriamente 1 caractere numérico.
-* **TransacaoId**: Representa o identificador da transação associada ao saldo. Deve conter obrigatoriamente 1 caractere numérico.
-* **ValorSaldo**: Representa o valor do saldo. Deve conter obrigatoriamente 1 caractere.
 
 
