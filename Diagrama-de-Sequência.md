@@ -103,6 +103,10 @@ Participantes:
 Fluxo de Eventos:
 
 1. Usuário inicia geração de relatório:
-    * Usuário acessa página de geração de relatórios
+   
+
+ * Usuário acessa página de geração de relatórios
     * Usuário define os critérios do relatório (data, tipo de transação,
 
+## Representação em Diagrama
+![Untitled](https://github.com/user-attachments/assets/7805f442-2a6e-4a6b-a1d9-d7d4fbae2634)
