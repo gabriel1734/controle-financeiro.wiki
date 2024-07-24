@@ -1,7 +1,7 @@
 # Requisitos Funcionais
 > Descrevem funcionalidades do sistema.
 
-## RF01 Autenticação do usuário 
+## RF01 Autenticação do usuário - Responsável: Gabriel Furniel
 
 ### Função:
 Cria um acesso ao usuário e nas demais entradas apenas solicita senha de acesso 
@@ -35,7 +35,8 @@ Cria um acesso ao usuário e nas demais entradas apenas solicita senha de acesso
 
 - Nenhum
 
-## RF02 Armazenar entradas e saídas
+## RF02 Armazenar entradas e saídas - Responsável: Diego Lima
+
 
 ### Função
 Armazena as entradas e saídas já categorizadas no banco de dados local
@@ -71,7 +72,7 @@ Ao usuário definir seu saldo e suas entradas e saídas financeiras o sistema ir
 
 
 
-## RF03 Painel administrativo de controle 
+## RF03 Painel administrativo de controle - Responsável: Joao Crispim Moreira Neto
 
 ### Função:
 
@@ -105,7 +106,7 @@ Ao usuário definir seu saldo e suas entradas e saídas financeiras o sistema ir
 - Nenhum.
 
 
-## RF04 Gerar Relatório dos gastos
+## RF04 Gerar Relatório dos gastos - Responsável: Daniel Sarti
 
 ### Função:
 
