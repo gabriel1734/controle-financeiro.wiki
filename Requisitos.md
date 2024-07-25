@@ -22,13 +22,13 @@ Cria um acesso ao usuário e nas demais entradas apenas solicita senha de acesso
 - Mensagem de sucesso.
 
 ### Ação
-
+- Verificar se as credenciais existem no banco de dados e, se sim, gerar um token de autenticação
 
 ### Pré-condições:
 - O programa deve estar em execução.
 
 ### Pós-condições:
-
+- O usuário estará autenticado e poderá acessar as funcionalidades do sistema.
 
 
 ### Efeitos Colaterais
@@ -46,7 +46,7 @@ Ao usuário definir seu saldo e suas entradas e saídas financeiras o sistema ir
 
 
 ### Entradas: 
-
+- Valor da transação (decimal), data da transação, categoria da transação (string), descrição (string).
 
 
 ### Origem: 
@@ -54,10 +54,10 @@ Ao usuário definir seu saldo e suas entradas e saídas financeiras o sistema ir
 - **Usuário**: A pessoa que está utilizando o sistema.
 
 ### Saída:
- 
+- ID da transação armazenada 
 
 ### Ação:
-
+-  Inserir os dados da transação em uma tabela do banco de dados.
 
 
 ### Pré-condições:
@@ -65,7 +65,7 @@ Ao usuário definir seu saldo e suas entradas e saídas financeiras o sistema ir
 - O programa deve estar em execução.
 
 ### Pós-condições:
-
+- A transação estará registrada no sistema e disponível para consulta.
 
 
 ### Efeitos Colaterais
@@ -75,9 +75,10 @@ Ao usuário definir seu saldo e suas entradas e saídas financeiras o sistema ir
 ## RF03 Painel administrativo de controle - Responsável: Joao Crispim Moreira Neto
 
 ### Função:
-
+- Permite que o usuário navegue pelo sistema modificando o controle de gastos 
 
 ### Descrição:
+- O painel administrativo fornecerá uma interface intuitiva para que o administrador possa configurar e gerenciar todos os aspectos do sistema.
 
 
 ### Entradas:
@@ -89,10 +90,10 @@ Ao usuário definir seu saldo e suas entradas e saídas financeiras o sistema ir
 - **Usuário**: A pessoa que está utilizando o sistema.
 
 ### Saída:
-
+- Confirmação de sucesso ou falha das operações
 
 ### Ação
-.
+- Permitir a criação, edição e exclusão de categorias de gastos.
 
 ### Pré-condições:
 
@@ -116,7 +117,7 @@ Ao usuário definir seu saldo e suas entradas e saídas financeiras o sistema ir
 - Este requisito descreve o processo de gerar um relatório de gastos 
 
 ### Entradas:
-
+- Período do relatório (data inicial, data final), tipo de relatório (resumo, detalhado), filtros (categoria, valor mínimo, valor máximo).
 
 ### Origem:
 
@@ -126,14 +127,14 @@ Ao usuário definir seu saldo e suas entradas e saídas financeiras o sistema ir
 - Mensagem de sucesso.
 
 ### Ação:
-
+- Consultar o banco de dados, filtrar os dados de acordo com os critérios e gerar o relatório.
 ### Pré-condições:
 
 - O programa deve estar em execução.
 
 
 ### Pós-condições:
-
+- O relatório estará disponível 
 
 
 ### Efeitos Colaterais
