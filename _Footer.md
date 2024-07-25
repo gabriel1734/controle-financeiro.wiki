@@ -1,0 +1,1 @@
+Controle-Financeiro - Versão 1.0 | Desenvolvido por [Gabriel Furniel](https://github.com/gabriel1734) e [João Crispim](https://github.com/Crispim14)|Banco de dados por [Daniel Sarti](https://github.com/DanielSarti)| Documentado por [Diego Lima](https://github.com/diegoanlima) | 22/07/2024 | [Link repositório](https://github.com/gabriel1734/controle-financeiro)
