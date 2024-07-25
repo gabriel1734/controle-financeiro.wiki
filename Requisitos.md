@@ -22,7 +22,7 @@ Cria um acesso ao usuário e nas demais entradas apenas solicita senha de acesso
 - Mensagem de sucesso.
 
 ### Ação
-- Verificar se as credenciais existem no banco de dados e, se sim, gerar um token de autenticação
+- Verificar se as credenciais existem no banco de dados e, se sim, Inicia sessão
 
 ### Pré-condições:
 - O programa deve estar em execução.
